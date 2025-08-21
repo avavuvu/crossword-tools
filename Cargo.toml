@@ -1,0 +1,18 @@
+[package]
+name = "crossword-tools"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "crossword_tools"  # This is the default
+
+[[bin]]
+name = "convert_ipuz"  # Same name as package (common) or different if you prefer
+
+[dependencies]
+anyhow = "1.0.99"
+chrono = "0.4.41"
+inquire = "0.7.5"
+serde = { version = "1", features = ["derive"] }
+serde-xml-rs = "0.8.1"
+serde_json = "1"
